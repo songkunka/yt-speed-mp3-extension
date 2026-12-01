@@ -1,0 +1,9 @@
+{
+  "name": "com.ytspeedmp3.host",
+  "description": "YouTube Speed MP3 Native Messaging Host",
+  "path": "C:\\Users\\WINDOWS\\.gemini\\antigravity\\scratch\\yt-speed-mp3-extension\\server\\native_host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://kbgmilojnbohinnjejcpepmmmholcimh/"
+  ]
+}

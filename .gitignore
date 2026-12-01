@@ -1,0 +1,8 @@
+dist/
+build/
+*.spec
+__pycache__/
+*.py[cod]
+server/server.log
+.DS_Store
+Thumbs.db
